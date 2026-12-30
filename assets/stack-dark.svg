@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" fill="none">
+  <rect x="0.5" y="0.5" width="1199" height="217" rx="12" fill="#0E1013" stroke="#242933"/>
+
+  <!-- Column dividers -->
+  <line x1="300" y1="0" x2="300" y2="218" stroke="#222730"/>
+  <line x1="600" y1="0" x2="600" y2="218" stroke="#222730"/>
+  <line x1="900" y1="0" x2="900" y2="218" stroke="#222730"/>
+
+  <!-- Header rule -->
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#222730"/>
+
+  <!-- Col 1: Security & Infra -->
+  <text x="28" y="33" fill="#E04868" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">01</text>
+  <text x="54" y="33" fill="#E8ECF2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">SECURITY &amp; INFRA</text>
+  <text x="28" y="88" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Cedar ABAC · Fail-Closed Auth</text>
+  <text x="28" y="118" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Active Directory · Entra ID</text>
+  <text x="28" y="148" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Defender · Intune · Elastic / Kibana</text>
+  <text x="28" y="178" fill="#8C95A4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Docker · Linux · PowerShell · Bash</text>
+
+  <!-- Col 2: Systems & AI -->
+  <text x="328" y="33" fill="#E04868" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">02</text>
+  <text x="354" y="33" fill="#E8ECF2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">SYSTEMS &amp; AI</text>
+  <text x="328" y="88" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Deterministic Agent Kernels</text>
+  <text x="328" y="118" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">MCP Servers · Multi-Agent Loops</text>
+  <text x="328" y="148" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Sigma Detection · Atomic Red Team</text>
+  <text x="328" y="178" fill="#8C95A4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">TypeScript · Python · SQLite WAL</text>
+
+  <!-- Col 3: Product & Web -->
+  <text x="628" y="33" fill="#E04868" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">03</text>
+  <text x="654" y="33" fill="#E8ECF2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">PRODUCT &amp; WEB</text>
+  <text x="628" y="88" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Next.js · React 19 · Vite · Hono</text>
+  <text x="628" y="118" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">PostgreSQL · Supabase (RLS)</text>
+  <text x="628" y="148" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Odoo ERP · EspoCRM · Webhooks</text>
+  <text x="628" y="178" fill="#8C95A4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Bun · Node.js · Firebase · Tailwind</text>
+
+  <!-- Col 4: Hardware & Edge -->
+  <text x="928" y="33" fill="#E04868" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">04</text>
+  <text x="954" y="33" fill="#E8ECF2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">HARDWARE &amp; EDGE</text>
+  <text x="928" y="88" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">ESP32 Microcontrollers · IoT</text>
+  <text x="928" y="118" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Raspberry Pi Automation</text>
+  <text x="928" y="148" fill="#C7CED9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Real-Time CV Gesture Control</text>
+  <text x="928" y="178" fill="#8C95A4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">Embedded C++ · Sensors · Local Net</text>
+</svg>

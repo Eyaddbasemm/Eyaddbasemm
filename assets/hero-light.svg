@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="65%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#EFEAE4"/>
+    </linearGradient>
+    <linearGradient id="rubyWash" x1="620" y1="155" x2="1200" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9E1F3A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#9E1F3A" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="fluteLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#141615" stop-opacity="0.0"/>
+      <stop offset="48%" stop-color="#141615" stop-opacity="0.045"/>
+      <stop offset="52%" stop-color="#9E1F3A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="cardClipL">
+      <rect x="0.5" y="0.5" width="1199" height="309" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect width="1200" height="310" fill="url(#bgLight)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#rubyWash)"/>
+
+    <!-- Subtle Swiss architectural grid lines -->
+    <g stroke="#141615" stroke-opacity="0.055" stroke-width="1">
+      <line x1="64" y1="0" x2="64" y2="310"/>
+      <line x1="360" y1="0" x2="360" y2="310"/>
+      <line x1="656" y1="0" x2="656" y2="310"/>
+      <line x1="952" y1="0" x2="952" y2="310"/>
+      <line x1="0" y1="74" x2="1200" y2="74"/>
+      <line x1="0" y1="242" x2="1200" y2="242"/>
+    </g>
+
+    <!-- Architectural diagonal flutes on right third -->
+    <g transform="translate(870,-40) rotate(14)">
+      <rect x="0" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="36" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="72" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="108" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="144" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="180" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="216" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="252" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+      <rect x="288" y="0" width="26" height="420" fill="url(#fluteLight)"/>
+    </g>
+
+    <!-- Minimal geometric architectural crosshairs -->
+    <g stroke="#9E1F3A" stroke-opacity="0.6" stroke-width="1">
+      <line x1="64" y1="68" x2="64" y2="80"/>
+      <line x1="58" y1="74" x2="70" y2="74"/>
+      <line x1="952" y1="236" x2="952" y2="248"/>
+      <line x1="946" y1="242" x2="958" y2="242"/>
+    </g>
+
+    <!-- Top status bar -->
+    <text x="64" y="47" fill="#5A5F66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">EYAD BASEM  //  CAIRO, EGYPT</text>
+
+    <circle cx="912" cy="43" r="3.5" fill="#9E1F3A"/>
+    <text x="1136" y="47" text-anchor="end" fill="#2A2D31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.8">CO-FOUNDER &amp; CISO · NORN</text>
+
+    <!-- Main headline -->
+    <text x="64" y="142" fill="#141618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.8">Security, infrastructure &amp; real-world systems.</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="184" fill="#525760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Fail-closed enterprise governance · Hybrid identity automation · Local-first AI · Embedded hardware</text>
+
+    <!-- Crimson precision datum bar -->
+    <rect x="64" y="210" width="44" height="2.5" rx="1.25" fill="#9E1F3A"/>
+
+    <!-- Bottom metadata strip -->
+    <text x="64" y="279" fill="#636870" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6">NORN  ·  VERTO WAVE (ALUM)  ·  COVENTRY CYBERSECURITY  ·  CYCAMP PRESIDENT</text>
+    <text x="1136" y="279" text-anchor="end" fill="#636870" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6">PRIVATE-FIRST WORKSPACE</text>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="14" stroke="#DDD9D0" stroke-width="1"/>
+</svg>
